@@ -1,0 +1,1 @@
+"As a developer, I want user to choose the difficulty of AI in the battleship game." Conversation: I created the button to choose the difficulty of the game. Conformation: After test, all the function of difficulty switch button working well. 
