@@ -1,1 +1,1 @@
-![](17392935_1415590521795240_1513763645_n.jpg)
+![](https://drive.google.com/file/d/0B86BVdoSd-NlbHZQZzZyX3JJT1U/view?usp=sharing)
