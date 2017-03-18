@@ -1,0 +1,3 @@
+"As a creator I want my game has more difficulty, that can makes players feels more fun and face more challenges."
+Conversation: In hard mode, the computer will randomly place its ships and have the special strategy to attack players, if computer hit players' ship, then in next round, computer will attack the nearest point that last shot computer hit.(four direction)
+Confirmation: After tested all code, the computer's ships all placed randomly and in hard mode the computer has a follow up attack logic.
