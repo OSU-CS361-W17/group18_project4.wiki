@@ -1,1 +1,1 @@
-![](<blockquote class="imgur-embed-pub" lang="en" data-id="a/VC3T7"><a href="//imgur.com/VC3T7"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)![](http://imgur.com/a/Ybl9M)
+![](http://i.imgur.com/MKmQrTs.jpg)
